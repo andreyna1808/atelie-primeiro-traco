@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andreyna1808.github.io/atelie-primeiro-traco/sitemap.xml
